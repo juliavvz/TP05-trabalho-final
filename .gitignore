@@ -1,0 +1,8 @@
+target/
+*.class
+*.log
+academia.db
+.idea/
+.vscode/
+*.iml
+.DS_Store
